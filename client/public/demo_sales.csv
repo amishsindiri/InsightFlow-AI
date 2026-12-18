@@ -1,0 +1,247 @@
+order_id,order_date,product,category,region,quantity,unit_price,revenue,profit,customer_segment
+ORD-1006,2024-01-01,Standing Desk,Furniture,East,2,450,900,252,Small Business
+ORD-1002,2024-01-05,Laptop Pro 15,Electronics,West,1,1200,1200,264,Corporate
+ORD-1007,2024-01-05,Notebook Pack,Stationery,South,28,10.61,297.08,129.08,Corporate
+ORD-1009,2024-01-06,Laptop Pro 15,Electronics,West,3,1200,3600,792,Corporate
+ORD-1004,2024-01-07,Notebook Pack,Stationery,South,6,12,72,36,Small Business
+ORD-1008,2024-01-12,Mechanical Keyboard,Electronics,West,2,76.62,153.24,36.24,Small Business
+ORD-1011,2024-01-13,Mechanical Keyboard,Electronics,West,2,90,180,63,Consumer
+ORD-1010,2024-01-17,USB-C Hub,Accessories,South,4,39.01,156.04,44.44,Small Business
+ORD-1000,2024-01-19,Office Chair,Furniture,East,5,210,1050,315,Corporate
+ORD-1001,2024-01-21,Wireless Mouse,Electronics,North,2,25,50,20,Small Business
+ORD-1003,2024-01-21,Laptop Pro 15,Electronics,West,1,1200,1200,264,
+ORD-1005,2024-01-23,Bookshelf,Furniture,West,5,130,650,195,Small Business
+ORD-1013,2024-02-01,Laptop Backpack,Accessories,South,6,32.93,197.58,-36.42,Consumer
+ORD-1016,2024-02-04,Bookshelf,Furniture,East,5,130,650,195,Corporate
+ORD-1018,2024-02-05,Notebook Pack,Stationery,South,19,12,228,114,Small Business
+ORD-1019,2024-02-05,Desk Organizer,Stationery,North,6,22,132,59.4,Consumer
+ORD-1020,2024-02-06,4K Monitor,Electronics,South,3,380,1140,285,Consumer
+ORD-1021,2024-02-08,Standing Desk,Furniture,West,5,402.1,2010.5,390.5,Small Business
+ORD-1023,2024-02-13,USB-C Hub,Accessories,West,3,40.9,122.7,39,Small Business
+ORD-1017,2024-02-15,Standing Desk,Furniture,North,5,450,2250,630,Consumer
+ORD-1014,2024-02-23,Wireless Mouse,Electronics,South,5,25,125,50,Consumer
+ORD-1012,2024-02-24,Office Chair,Furniture,East,4,186.05,744.2,156.2,Corporate
+ORD-1015,2024-02-28,4K Monitor,Electronics,West,1,380,380,95,Consumer
+ORD-1022,2024-02-28,Wireless Mouse,Electronics,West,2,25,50,20,Small Business
+ORD-1028,2024-03-01,USB-C Hub,Accessories,East,3,45,135,51.3,Corporate
+ORD-1030,2024-03-01,Office Chair,Furniture,West,6,182.04,1092.24,210.24,Corporate
+ORD-1034,2024-03-05,Noise-Cancel Headphones,Accessories,South,2,180,360,108,Corporate
+ORD-1036,2024-03-06,Gel Pens Box,Stationery,South,14,8.24,115.36,52.36,Small Business
+ORD-1026,2024-03-09,Wireless Mouse,Electronics,West,3,25,75,30,Corporate
+ORD-1027,2024-03-12,4K Monitor,Electronics,West,3,380,1140,285,Consumer
+ORD-1024,2024-03-16,Gel Pens Box,Stationery,North,29,9,261,130.5,Consumer
+ORD-1031,2024-03-17,Laptop Backpack,Accessories,East,1,60,60,21,Small Business
+ORD-1025,2024-03-24,4K Monitor,Electronics,West,2,359.53,719.06,149.06,Small Business
+ORD-1033,2024-03-24,Wireless Mouse,Electronics,West,3,25,75,30,Corporate
+ORD-1032,2024-03-25,Mechanical Keyboard,Electronics,East,2,90,180,63,Consumer
+ORD-1029,2024-03-28,Laptop Pro 15,Electronics,West,2,1031.58,2063.16,191.16,Corporate
+ORD-1035,2024-03-28,4K Monitor,Electronics,West,1,380,380,95,Corporate
+ORD-1038,2024-04-01,4K Monitor,Electronics,South,2,218.71,437.42,-132.58,Corporate
+ORD-1042,2024-04-03,Gel Pens Box,Stationery,West,25,9,225,112.5,Corporate
+ORD-1045,2024-04-03,Noise-Cancel Headphones,Accessories,North,6,180,1080,324,Small Business
+ORD-1046,2024-04-03,Laptop Pro 15,Electronics,West,3,1200,3600,792,Consumer
+ORD-1039,2024-04-04,Laptop Backpack,Accessories,West,6,52.51,315.06,81.06,Small Business
+ORD-1048,2024-04-04,Gel Pens Box,Stationery,West,6,9,54,27,Small Business
+ORD-1049,2024-04-06,USB-C Hub,Accessories,South,4,45,180,68.4,Consumer
+ORD-1040,2024-04-11,USB-C Hub,Accessories,West,2,45,90,34.2,Consumer
+ORD-1037,2024-04-14,Gel Pens Box,Stationery,West,22,9,198,99,Corporate
+ORD-1043,2024-04-16,Gel Pens Box,Stationery,South,15,8.19,122.85,55.35,Corporate
+ORD-1041,2024-04-18,Laptop Pro 15,Electronics,East,1,1200,1200,264,Small Business
+ORD-1047,2024-04-21,Bookshelf,Furniture,North,1,112.39,112.39,21.39,Consumer
+ORD-1044,2024-04-26,Wireless Mouse,Electronics,West,1,25,25,10,Small Business
+ORD-1050,2024-05-01,USB-C Hub,Accessories,West,6,41.65,249.9,82.5,Small Business
+ORD-1059,2024-05-02,Standing Desk,Furniture,West,3,392.83,1178.49,206.49,Corporate
+ORD-1053,2024-05-03,Laptop Backpack,Accessories,North,4,38.99,155.96,-0.04,Small Business
+ORD-1058,2024-05-03,Bookshelf,Furniture,South,1,116.2,116.2,25.2,Corporate
+ORD-1062,2024-05-03,Mechanical Keyboard,Electronics,West,6,90,540,189,Small Business
+ORD-1054,2024-05-06,Bookshelf,Furniture,West,3,115.18,345.54,72.54,Small Business
+ORD-1056,2024-05-06,Standing Desk,Furniture,North,2,450,900,252,Small Business
+ORD-1057,2024-05-11,4K Monitor,Electronics,,1,380,380,95,Consumer
+ORD-1061,2024-05-14,Bookshelf,Furniture,West,2,130,260,78,Small Business
+ORD-1051,2024-05-16,Mechanical Keyboard,Electronics,East,2,76.93,153.86,36.86,Small Business
+ORD-1055,2024-05-20,Bookshelf,Furniture,West,3,130,390,117,Corporate
+ORD-1052,2024-05-23,Bookshelf,Furniture,West,1,130,130,39,Small Business
+ORD-1060,2024-05-25,Standing Desk,Furniture,West,4,450,1800,504,Small Business
+ORD-1070,2024-06-07,Laptop Backpack,Accessories,West,3,60,180,63,Small Business
+ORD-1066,2024-06-08,Wireless Mouse,Electronics,West,3,25,75,30,Small Business
+ORD-1072,2024-06-08,Notebook Pack,Stationery,North,11,10.97,120.67,54.67,Corporate
+ORD-1065,2024-06-09,Office Chair,Furniture,South,6,192.86,1157.16,275.16,Corporate
+ORD-1064,2024-06-10,Laptop Backpack,Accessories,East,2,54.27,108.54,30.54,Small Business
+ORD-1067,2024-06-11,Notebook Pack,Stationery,South,12,12,144,72,Corporate
+ORD-1069,2024-06-11,USB-C Hub,Accessories,North,4,45,180,68.4,Corporate
+ORD-1071,2024-06-12,Mechanical Keyboard,Electronics,West,6,90,540,189,Corporate
+ORD-1075,2024-06-13,4K Monitor,Electronics,East,1,380,380,95,Small Business
+ORD-1063,2024-06-19,Laptop Backpack,Accessories,East,3,37.55,112.65,-4.35,Small Business
+ORD-1073,2024-06-22,Mechanical Keyboard,Electronics,East,4,77.38,309.52,75.52,Corporate
+ORD-1068,2024-06-23,4K Monitor,Electronics,North,2,380,760,190,Small Business
+ORD-1074,2024-06-23,Bookshelf,Furniture,West,4,130,520,156,Small Business
+ORD-1083,2024-07-01,Wireless Mouse,Electronics,South,4,14.21,56.84,-3.16,Corporate
+ORD-1076,2024-07-03,Bookshelf,Furniture,East,5,130,650,195,Corporate
+ORD-1084,2024-07-05,Notebook Pack,Stationery,South,8,11.24,89.92,41.92,Consumer
+ORD-1086,2024-07-05,Noise-Cancel Headphones,Accessories,North,2,180,360,108,Consumer
+ORD-1077,2024-07-06,Gel Pens Box,Stationery,East,11,9,99,49.5,Small Business
+ORD-1079,2024-07-08,Laptop Pro 15,Electronics,South,3,1200,3600,792,Small Business
+ORD-1087,2024-07-09,4K Monitor,Electronics,West,2,344.49,688.98,118.98,Corporate
+ORD-1085,2024-07-14,4K Monitor,Electronics,North,1,380,380,95,Consumer
+ORD-1088,2024-07-15,Wireless Mouse,Electronics,North,4,25,100,40,Small Business
+ORD-1081,2024-07-16,Standing Desk,Furniture,South,1,450,450,126,Consumer
+ORD-1080,2024-07-20,USB-C Hub,Accessories,South,3,39.06,117.18,33.48,Consumer
+ORD-1078,2024-07-23,Standing Desk,Furniture,East,1,450,450,126,Consumer
+ORD-1082,2024-07-28,Notebook Pack,Stationery,West,5,12,60,30,Corporate
+ORD-1091,2024-08-02,Noise-Cancel Headphones,Accessories,West,4,180,720,216,Consumer
+ORD-1094,2024-08-02,Wireless Mouse,Electronics,East,3,23.74,71.22,26.22,Consumer
+ORD-1093,2024-08-04,Bookshelf,Furniture,North,6,130,780,234,Corporate
+ORD-1089,2024-08-07,Gel Pens Box,Stationery,South,17,8.25,140.25,63.75,Consumer
+ORD-1092,2024-08-19,Desk Organizer,Stationery,South,20,20.56,411.2,169.2,Small Business
+ORD-1090,2024-08-23,Noise-Cancel Headphones,Accessories,North,6,180,1080,324,Consumer
+ORD-1095,2024-08-28,Standing Desk,Furniture,North,5,450,2250,630,Small Business
+ORD-1096,2024-09-04,Mechanical Keyboard,Electronics,West,6,90,540,189,Corporate
+ORD-1104,2024-09-05,Office Chair,Furniture,North,5,210,1050,315,Corporate
+ORD-1103,2024-09-06,Office Chair,Furniture,North,6,191.78,1150.68,268.68,Small Business
+ORD-1097,2024-09-10,Laptop Backpack,Accessories,North,2,56.61,113.22,35.22,Corporate
+ORD-1102,2024-09-11,Laptop Backpack,Accessories,North,3,60,180,63,Consumer
+ORD-1100,2024-09-12,Bookshelf,Furniture,North,1,113.12,113.12,22.12,Small Business
+ORD-1099,2024-09-13,Gel Pens Box,Stationery,North,13,8.41,109.33,50.83,Small Business
+ORD-1108,2024-09-15,Desk Organizer,Stationery,North,18,22,396,178.2,Small Business
+ORD-1098,2024-09-19,USB-C Hub,Accessories,East,4,45,180,68.4,Consumer
+ORD-1106,2024-09-19,Laptop Pro 15,Electronics,South,3,1200,3600,792,Consumer
+ORD-1105,2024-09-20,Notebook Pack,Stationery,South,7,6.31,44.17,2.17,Corporate
+ORD-1101,2024-09-25,Office Chair,Furniture,East,4,210,840,252,Consumer
+ORD-1107,2024-09-28,Laptop Backpack,Accessories,North,6,51.44,308.64,74.64,Corporate
+ORD-1114,2024-10-04,Gel Pens Box,Stationery,North,21,8.3,174.3,79.8,Small Business
+ORD-1120,2024-10-04,Noise-Cancel Headphones,Accessories,South,2,180,360,108,Small Business
+ORD-1113,2024-10-09,4K Monitor,Electronics,South,2,215.26,430.52,-139.48,Corporate
+ORD-1111,2024-10-13,Bookshelf,Furniture,South,4,130,520,156,Small Business
+ORD-1116,2024-10-13,Laptop Backpack,Accessories,West,4,60,240,84,Consumer
+ORD-1109,2024-10-15,Office Chair,Furniture,South,4,210,840,252,Corporate
+ORD-1118,2024-10-16,4K Monitor,Electronics,East,1,241.32,241.32,-43.68,Corporate
+ORD-1115,2024-10-17,USB-C Hub,Accessories,East,1,45,45,17.1,Corporate
+ORD-1117,2024-10-17,Laptop Pro 15,Electronics,West,1,1200,1200,264,Corporate
+ORD-1121,2024-10-21,4K Monitor,Electronics,South,2,338,676,106,Corporate
+ORD-1110,2024-10-23,4K Monitor,Electronics,East,2,237.05,474.1,-95.9,Small Business
+ORD-1112,2024-10-24,Standing Desk,Furniture,East,3,450,1350,,Corporate
+ORD-1119,2024-10-26,Bookshelf,Furniture,East,5,130,650,195,Small Business
+ORD-1129,2024-11-01,Noise-Cancel Headphones,Accessories,East,6,180,1080,324,Corporate
+ORD-1125,2024-11-02,Noise-Cancel Headphones,Accessories,West,5,180,900,270,Consumer
+ORD-1127,2024-11-02,USB-C Hub,Accessories,West,3,25.45,76.35,-7.35,Small Business
+ORD-1133,2024-11-02,USB-C Hub,Accessories,South,5,38.36,191.8,52.3,Small Business
+ORD-1124,2024-11-03,Desk Organizer,Stationery,North,29,22,638,287.1,Corporate
+ORD-1123,2024-11-07,4K Monitor,Electronics,West,1,380,380,95,Small Business
+ORD-1136,2024-11-08,Standing Desk,Furniture,South,3,450,1350,378,Small Business
+ORD-1142,2024-11-10,Gel Pens Box,Stationery,South,16,9,144,72,Corporate
+ORD-1122,2024-11-12,4K Monitor,Electronics,West,2,380,760,190,Corporate
+ORD-1140,2024-11-14,Office Chair,Furniture,South,2,210,420,126,Corporate
+ORD-1137,2024-11-15,Desk Organizer,Stationery,East,7,22,154,69.3,Corporate
+ORD-1131,2024-11-19,Mechanical Keyboard,Electronics,West,6,48.48,290.88,-60.12,Small Business
+ORD-1128,2024-11-20,USB-C Hub,Accessories,West,2,45,90,34.2,Corporate
+ORD-1132,2024-11-20,Office Chair,Furniture,West,5,210,1050,315,Consumer
+ORD-1141,2024-11-23,Noise-Cancel Headphones,Accessories,West,4,158.94,635.76,131.76,Consumer
+ORD-1126,2024-11-25,Mechanical Keyboard,Electronics,North,6,90,540,189,Corporate
+ORD-1135,2024-11-25,Standing Desk,Furniture,West,1,395.63,395.63,71.63,Consumer
+ORD-1139,2024-11-25,Gel Pens Box,Stationery,West,27,9,243,121.5,Corporate
+ORD-1130,2024-11-26,Desk Organizer,Stationery,West,11,22,242,108.9,Corporate
+ORD-1134,2024-11-26,Noise-Cancel Headphones,Accessories,East,1,180,180,54,Small Business
+ORD-1138,2024-11-28,Noise-Cancel Headphones,Accessories,South,4,168.83,675.32,171.32,Small Business
+ORD-1162,2024-12-01,4K Monitor,Electronics,East,3,380,1140,285,Corporate
+ORD-1154,2024-12-05,Noise-Cancel Headphones,Accessories,North,1,160.74,160.74,34.74,Small Business
+ORD-1144,2024-12-07,Wireless Mouse,Electronics,East,5,25,125,50,Consumer
+ORD-1157,2024-12-07,Laptop Pro 15,Electronics,North,1,1200,1200,264,Corporate
+ORD-1147,2024-12-08,Desk Organizer,Stationery,South,10,20.2,202,81,Corporate
+ORD-1146,2024-12-09,Laptop Backpack,Accessories,South,1,51.71,51.71,12.71,Consumer
+ORD-1150,2024-12-10,4K Monitor,Electronics,North,1,380,380,95,Corporate
+ORD-1164,2024-12-11,Notebook Pack,Stationery,East,29,12,348,174,Corporate
+ORD-1161,2024-12-12,Desk Organizer,Stationery,West,26,13.3,345.8,31.2,Consumer
+ORD-1145,2024-12-13,Mechanical Keyboard,Electronics,East,4,90,360,126,Corporate
+ORD-1156,2024-12-14,Gel Pens Box,Stationery,North,20,9,180,90,Small Business
+ORD-1148,2024-12-15,Mechanical Keyboard,Electronics,South,4,90,360,126,Consumer
+ORD-1160,2024-12-16,Notebook Pack,Stationery,South,18,6.88,123.84,15.84,Corporate
+ORD-1163,2024-12-16,4K Monitor,Electronics,East,1,380,380,95,Small Business
+ORD-1153,2024-12-17,Office Chair,Furniture,South,1,210,210,63,Corporate
+ORD-1151,2024-12-19,Noise-Cancel Headphones,Accessories,North,4,180,720,216,Corporate
+ORD-1152,2024-12-21,4K Monitor,Electronics,West,1,380,380,95,Consumer
+ORD-1155,2024-12-21,Notebook Pack,Stationery,South,25,12,300,150,Corporate
+ORD-1166,2024-12-22,Bookshelf,Furniture,South,3,130,390,117,Consumer
+ORD-1143,2024-12-23,Laptop Pro 15,Electronics,East,3,706.37,2119.11,-688.89,Small Business
+ORD-1159,2024-12-23,Office Chair,Furniture,South,3,210,630,189,Small Business
+ORD-1167,2024-12-25,Office Chair,Furniture,South,1,189.37,189.37,42.37,Small Business
+ORD-1149,2024-12-26,Notebook Pack,Stationery,West,18,10.25,184.5,76.5,Consumer
+ORD-1158,2024-12-27,Desk Organizer,Stationery,East,24,22,528,237.6,Consumer
+ORD-1165,2024-12-28,Office Chair,Furniture,East,5,192.43,962.15,227.15,Small Business
+ORD-1170,2025-01-01,4K Monitor,Electronics,South,2,355.75,711.5,141.5,Consumer
+ORD-1175,2025-01-02,Gel Pens Box,Stationery,West,18,9,162,81,Small Business
+ORD-1171,2025-01-14,Notebook Pack,Stationery,South,18,11.16,200.88,92.88,Consumer
+ORD-1174,2025-01-15,Mechanical Keyboard,Electronics,East,6,80.63,483.78,132.78,Small Business
+ORD-1177,2025-01-15,Standing Desk,Furniture,South,4,450,1800,504,Small Business
+ORD-1168,2025-01-17,Standing Desk,Furniture,South,5,450,2250,630,Small Business
+ORD-1173,2025-01-17,4K Monitor,Electronics,North,2,380,760,190,Consumer
+ORD-1176,2025-01-18,Gel Pens Box,Stationery,South,19,9,171,85.5,Consumer
+ORD-1172,2025-01-19,Bookshelf,Furniture,South,5,130,650,195,Consumer
+ORD-1178,2025-01-23,Bookshelf,Furniture,North,3,117.36,352.08,79.08,Small Business
+ORD-1169,2025-01-26,4K Monitor,Electronics,West,2,241.86,483.72,-86.28,Small Business
+ORD-1179,2025-01-26,Mechanical Keyboard,Electronics,West,4,90,360,126,Small Business
+ORD-1182,2025-02-07,USB-C Hub,Accessories,North,5,27.24,136.2,-3.3,Consumer
+ORD-1180,2025-02-09,Office Chair,Furniture,West,1,183.91,183.91,36.91,Corporate
+ORD-1185,2025-02-13,Mechanical Keyboard,Electronics,South,3,90,270,94.5,Corporate
+ORD-1184,2025-02-14,Office Chair,Furniture,South,5,181.08,905.4,170.4,Consumer
+ORD-1186,2025-02-14,Mechanical Keyboard,Electronics,North,6,90,540,189,Small Business
+ORD-1188,2025-02-15,Mechanical Keyboard,Electronics,West,3,90,270,94.5,Corporate
+ORD-1181,2025-02-16,Standing Desk,Furniture,West,5,450,2250,630,Consumer
+ORD-1187,2025-02-17,4K Monitor,Electronics,East,1,346.54,346.54,61.54,Small Business
+ORD-1189,2025-02-24,Bookshelf,Furniture,North,2,130,260,78,Corporate
+ORD-1190,2025-02-24,Laptop Backpack,Accessories,North,2,60,120,42,Consumer
+ORD-1191,2025-02-24,Mechanical Keyboard,Electronics,East,3,90,270,94.5,Corporate
+ORD-1183,2025-02-28,Gel Pens Box,Stationery,West,17,9,153,76.5,Small Business
+ORD-1202,2025-03-04,Wireless Mouse,Electronics,West,3,14.78,44.34,-0.66,Small Business
+ORD-1199,2025-03-05,Laptop Pro 15,Electronics,East,2,1200,2400,528,Corporate
+ORD-1201,2025-03-07,Standing Desk,Furniture,West,5,450,2250,630,Corporate
+ORD-1192,2025-03-09,Bookshelf,Furniture,West,4,130,520,156,Small Business
+ORD-1195,2025-03-14,Bookshelf,Furniture,North,6,130,780,234,Corporate
+ORD-1244,2025-03-14,Laptop Pro 15,Electronics,West,60,1150,69000,15000,Corporate
+ORD-1196,2025-03-15,Notebook Pack,Stationery,East,21,10.35,217.35,91.35,Small Business
+ORD-1204,2025-03-15,Bookshelf,Furniture,East,6,114.83,688.98,142.98,Corporate
+ORD-1198,2025-03-19,Bookshelf,Furniture,West,2,130,260,78,Consumer
+ORD-1200,2025-03-20,Standing Desk,Furniture,East,2,450,900,252,Small Business
+ORD-1193,2025-03-22,Bookshelf,Furniture,South,2,130,260,78,Corporate
+ORD-1194,2025-03-24,Wireless Mouse,Electronics,West,3,25,75,30,Consumer
+ORD-1197,2025-03-25,Office Chair,Furniture,East,3,210,630,189,Corporate
+ORD-1203,2025-03-25,Laptop Backpack,Accessories,North,1,56.29,56.29,17.29,Corporate
+ORD-1209,2025-04-01,Office Chair,Furniture,South,3,116.3,348.9,-92.1,Small Business
+ORD-1215,2025-04-01,Laptop Pro 15,Electronics,West,3,1200,3600,792,Corporate
+ORD-1207,2025-04-04,USB-C Hub,Accessories,East,6,45,270,102.6,Consumer
+ORD-1214,2025-04-05,Laptop Backpack,Accessories,South,4,60,240,84,Consumer
+ORD-1217,2025-04-06,Noise-Cancel Headphones,Accessories,West,3,167.7,503.1,125.1,Consumer
+ORD-1206,2025-04-07,4K Monitor,Electronics,West,1,380,380,95,Consumer
+ORD-1216,2025-04-11,Noise-Cancel Headphones,Accessories,North,2,170.17,340.34,88.34,Corporate
+ORD-1208,2025-04-13,USB-C Hub,Accessories,West,6,40.84,245.04,77.64,Corporate
+ORD-1213,2025-04-13,Standing Desk,Furniture,South,2,450,900,252,Small Business
+ORD-1210,2025-04-14,Office Chair,Furniture,North,6,210,1260,378,Corporate
+ORD-1212,2025-04-15,Noise-Cancel Headphones,Accessories,North,3,180,540,162,Small Business
+ORD-1205,2025-04-27,Office Chair,Furniture,North,1,182.69,182.69,35.69,Small Business
+ORD-1211,2025-04-27,Gel Pens Box,Stationery,West,23,4.95,113.85,10.35,Consumer
+ORD-1228,2025-05-02,4K Monitor,Electronics,East,1,345.18,345.18,60.18,Corporate
+ORD-1222,2025-05-03,Standing Desk,Furniture,South,1,404.87,404.87,80.87,Consumer
+ORD-1226,2025-05-14,Desk Organizer,Stationery,East,22,19.18,421.96,155.76,Small Business
+ORD-1227,2025-05-15,Office Chair,Furniture,North,2,210,420,126,Consumer
+ORD-1225,2025-05-16,Notebook Pack,Stationery,West,19,12,228,114,Consumer
+ORD-1219,2025-05-23,Standing Desk,Furniture,West,3,450,1350,378,Consumer
+ORD-1230,2025-05-23,Laptop Backpack,Accessories,East,3,56.3,168.9,51.9,Consumer
+ORD-1221,2025-05-25,Noise-Cancel Headphones,Accessories,West,6,180,1080,324,Consumer
+ORD-1224,2025-05-25,Bookshelf,Furniture,North,5,130,650,195,Corporate
+ORD-1223,2025-05-27,USB-C Hub,Accessories,East,2,39.27,78.54,22.74,Small Business
+ORD-1229,2025-05-27,Mechanical Keyboard,Electronics,West,2,90,180,63,Consumer
+ORD-1218,2025-05-28,USB-C Hub,Accessories,South,2,23.11,46.22,-9.58,Consumer
+ORD-1220,2025-05-28,4K Monitor,Electronics,West,1,333.89,333.89,48.89,Consumer
+ORD-1234,2025-06-02,Mechanical Keyboard,Electronics,East,2,90,180,63,Consumer
+ORD-1243,2025-06-07,Bookshelf,Furniture,West,6,130,780,234,Corporate
+ORD-1241,2025-06-12,Laptop Pro 15,Electronics,East,3,1200,3600,792,Consumer
+ORD-1238,2025-06-13,Office Chair,Furniture,North,1,210,210,63,Small Business
+ORD-1239,2025-06-19,4K Monitor,Electronics,South,3,380,1140,285,Small Business
+ORD-1233,2025-06-21,Standing Desk,Furniture,East,5,410.88,2054.4,434.4,Small Business
+ORD-1235,2025-06-21,Desk Organizer,Stationery,North,16,22,352,158.4,Consumer
+ORD-1240,2025-06-21,Noise-Cancel Headphones,Accessories,West,1,180,180,54,Small Business
+ORD-1236,2025-06-25,Bookshelf,Furniture,North,2,130,260,78,Consumer
+ORD-1232,2025-06-27,Mechanical Keyboard,Electronics,East,2,84.17,168.34,51.34,Corporate
+ORD-1237,2025-06-27,Standing Desk,Furniture,East,5,450,2250,630,Small Business
+ORD-1242,2025-06-27,Laptop Pro 15,Electronics,North,3,1200,3600,792,Corporate
+ORD-1231,2025-06-28,USB-C Hub,Accessories,East,2,39.77,79.54,23.74,Small Business
+ORD-1024,2024-03-16,Gel Pens Box,Stationery,North,29,9,261,130.5,Consumer
